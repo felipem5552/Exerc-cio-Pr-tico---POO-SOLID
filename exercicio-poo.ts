@@ -5,7 +5,6 @@ class Jogador {
     this.estado = "Offline"
   }
 
-  // Método para ficar online
   ficarOnline(): void {
     if (this.estado === "Offline") {
       this.estado = "Online"
@@ -15,7 +14,6 @@ class Jogador {
     }
   }
 
-  // Método para iniciar jogo
   iniciarJogo(): void {
     if (this.estado === "Online") {
       this.estado = "Em Jogo"
@@ -25,7 +23,6 @@ class Jogador {
     }
   }
 
-  // Método para pausar jogo
   pausarJogo(): void {
     if (this.estado === "Em Jogo") {
       this.estado = "Pausado";
@@ -34,8 +31,7 @@ class Jogador {
       console.log("Falha: não pode pausar jogo neste estado.")
     }
   }
-
-  // Método para desconectar
+  
   desconectar(): void {
     if (this.estado === "Pausado" || this.estado === "Em Jogo" || this.estado === "Online") {
       this.estado = "Offline"
